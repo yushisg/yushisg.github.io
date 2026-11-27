@@ -10,9 +10,11 @@ Before joining the University of Osaka, I was a post-doctoral research fellow at
 
 ## Research Interests
 - **Computational Neurolinguistics:** Naturalistic methods; cognitive modeling; fMRI, MEG, EEG
-- **Syntax:** Creole formation 
+- **Syntax:** Creole formation
 
 ## News
+- **[Nov. 2026]** I gave an oral presentation on creole formation at 3rd International
+Seminar on Biodiversity and Conservation, Kota Kinabalu, Sabah, Malaysia.
 - **[Oct. 2026]** Two posters were presented at SNL2026@Geneva
 - **[July. 2026]** We have released BCCWJ-Brain, a dataset that includes fMRI, MEG, and EEG data.
 
