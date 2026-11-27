@@ -14,8 +14,8 @@ Before joining the University of Osaka, I was a post-doctoral research fellow at
 
 ## News
 - **[Nov. 2026]** I gave an oral presentation on creole formation at 3rd International
-Seminar on Biodiversity and Conservation@Kota Kinabalu, Sabah, Malaysia.
-- **[Oct. 2026]** Two posters were presented at SNL2026@Geneva, Switzerland.
+Seminar on Biodiversity and Conservation, Kota Kinabalu, Sabah, Malaysia.
+- **[Oct. 2026]** Two posters were presented at SNL2026, Geneva, Switzerland.
 - **[July. 2026]** We have released BCCWJ-Brain, a dataset that includes fMRI, MEG, and EEG data.
 
 {% include_relative _includes/publications.md %}
