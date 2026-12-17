@@ -1,0 +1,37 @@
+# The homepage sorts these by date (newest first) and shows the latest few;
+# change how many in _includes/talks.md. "authors" (only for co-authored work) and
+# "page" (a link for the title) are optional.
+# tag: Talk, Invited talk, Poster, Workshop, ...
+
+- date: 2026-11-21
+  title: "How language hybridization shapes the emergence of new languages"
+  venue: Seminar on Biodiversity & Conservation, Sabah, Malaysia
+  tag: Talk
+- date: 2026-11-15
+  title: "Syntax: Mathematical formalization of Merge and its significance for theoretical linguistics"
+  authors: Sarasa Takeda, Yushi Sugimoto
+  venue: LSJ 173rd Meeting, Nagasaki, Japan
+  tag: Workshop
+- date: 2026-10-01
+  title: "Information-theoretic storage cost in the brain: fMRI and EEG evidence from naturalistic sentence comprehension"
+  authors: Yushi Sugimoto, Kohei Kajikawa, Shinnosuke Isono
+  venue: SNL 2026, Geneva, Switzerland
+  tag: Poster
+- date: 2026-09-30
+  title: "Hierarchical Speech Representations in Whisper Align with MEG Responses During Natural Speech Listening"
+  authors: Itsuki Hamada, Yushi Sugimoto, Masahiro Yamashita, Shinji Nishimoto, Hiromu Sakai
+  venue: SNL 2026, Geneva, Switzerland
+  tag: Poster
+- date: 2026-05-16
+  title: "CED revisited"
+  venue: ELSJ 98th General Meeting, Kyoto, Japan
+  tag: Talk
+- date: 2026-03-23
+  title: "BCCWJ-MRI/MEG: Modeling Sentence Processing in the Brain with Language Models"
+  venue: Tohoku University, Sendai, Japan
+  tag: Invited talk
+  page: https://www.aisogochi.tohoku.ac.jp/en/archives/805
+- date: 2026-03-06
+  title: "Evaluating Language Models Using Brain Data"
+  venue: Kyushu University, Fukuoka, Japan
+  tag: Invited talk

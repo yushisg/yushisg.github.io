@@ -1,0 +1,9 @@
+/* Date-column list used by Recent Publications and Recent Presentations. */
+.timeline, .publications ol.timeline { list-style: none; padding: 0 0 0 20px; margin: 1rem 0 0.5rem; }
+.timeline > li, .publications ol.timeline > li { display: flex; gap: 1rem; margin-bottom: 0.9rem; }
+.timeline .tl-date { flex: 0 0 4.8em; color: var(--global-text-color-light, #828282); font-size: 0.9em; padding-top: 0.1em; }
+.timeline .tl-body { min-width: 0; }
+.timeline .title { font-weight: bolder; }
+.timeline .links { margin-top: 0.25rem; }
+.timeline-more { padding-left: 20px; font-size: 0.9em; }
+.publications { margin-top: 0; }
