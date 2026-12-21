@@ -5,7 +5,7 @@
 
 - date: 2026-11-21
   title: "How language hybridization shapes the emergence of new languages"
-  venue: Seminar on Biodiversity & Conservation, Sabah, Malaysia
+  venue: 3rd International Seminar on Biodiversity & Conservation, Sabah, Malaysia
   tag: Talk
 - date: 2026-11-15
   title: "Syntax: Mathematical formalization of Merge and its significance for theoretical linguistics"
@@ -22,16 +22,3 @@
   authors: Itsuki Hamada, Yushi Sugimoto, Masahiro Yamashita, Shinji Nishimoto, Hiromu Sakai
   venue: SNL 2026, Geneva, Switzerland
   tag: Poster
-- date: 2026-05-16
-  title: "CED revisited"
-  venue: ELSJ 98th General Meeting, Kyoto, Japan
-  tag: Talk
-- date: 2026-03-23
-  title: "BCCWJ-MRI/MEG: Modeling Sentence Processing in the Brain with Language Models"
-  venue: Tohoku University, Sendai, Japan
-  tag: Invited talk
-  page: https://www.aisogochi.tohoku.ac.jp/en/archives/805
-- date: 2026-03-06
-  title: "Evaluating Language Models Using Brain Data"
-  venue: Kyushu University, Fukuoka, Japan
-  tag: Invited talk
